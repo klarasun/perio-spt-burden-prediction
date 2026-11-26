@@ -1,0 +1,9 @@
+# data are downloaded from PhysioNet, not redistributed here
+dataset/
+# analysis outputs
+rerun_results/
+rerun_results_upload.zip
+__pycache__/
+*.pyc
+*.pkl
+*.tmp
